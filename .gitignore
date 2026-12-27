@@ -1,0 +1,7 @@
+# SwiftBrowser: staging packages and `swiftbrowser build` output
+.swiftbrowser/
+dist/
+# Xcode
+xcuserdata/
+DerivedData/
+.DS_Store

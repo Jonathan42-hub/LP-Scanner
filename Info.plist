@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Die Kamera erkennt Cover, Barcodes und Katalognummern deiner Schallplatten und macht Fotos für deine Inserate. Die Bilder werden direkt auf dem iPhone ausgewertet.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Speichert die Fotos für dein Inserat in deiner Mediathek.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Speichert die Fotos für dein Inserat in deiner Mediathek.</string>
+	<key>UIFileSharingEnabled</key>
+	<true/>
+</dict>
+</plist>
